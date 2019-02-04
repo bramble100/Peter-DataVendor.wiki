@@ -1,5 +1,5 @@
 Merge rules:
-- all tests are green
+- all tests are green (or reasonably ignored)
 - one successful full cycle
   - download
   - add isins
